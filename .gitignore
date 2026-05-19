@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+models/
+mlruns/
+*.pyc
+__pycache__
+.env
